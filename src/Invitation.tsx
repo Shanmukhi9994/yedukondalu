@@ -11,7 +11,6 @@ import {
 import Reveal from './components/Reveal'
 import Countdown from './components/Countdown'
 import OrnamentDivider from './components/OrnamentDivider'
-import MusicToggle from './components/MusicToggle'
 import {
   MUHURTHAM_LABEL,
   MUHURTHAM_TIME_PLACEHOLDER,
@@ -23,6 +22,7 @@ import {
   RECEPTION_DIRECTIONS,
   CONTACTS,
   COMPLIMENTS_FROM,
+  SACRED_TEXT,
 } from './config'
 
 function TiltCard({ children, className = '' }: { children: ReactNode; className?: string }) {
@@ -66,7 +66,7 @@ export default function Invitation() {
         <div className="hero__scrim" />
         <div className="hero__overlay">
           <div className="hero__text">
-            <p className="hero__sacred shimmer-text">|| Sri Rama Jayam ||</p>
+            <p className="hero__sacred shimmer-text">{SACRED_TEXT}</p>
             <h2 className="hero__telugu">రేవు వారి పెళ్ళికి ఆహ్వానము</h2>
             <p className="hero__subtitle">Revu Family Wedding Invitation</p>
             <p className="hero__invite">
@@ -82,8 +82,6 @@ export default function Invitation() {
           </div>
         </div>
       </section>
-
-      <MusicToggle />
 
       <OrnamentDivider />
 
@@ -285,7 +283,7 @@ export default function Invitation() {
 
         <Reveal delay={200}>
           <p className="footer__telugu">శుభం ఆయురారోగ్య సంపద అభివృద్ధిరస్తు</p>
-          <p className="footer__fine shimmer-text">|| Sri Rama Jayam ||</p>
+          <p className="footer__fine shimmer-text">{SACRED_TEXT}</p>
         </Reveal>
       </footer>
     </main>

@@ -43,7 +43,7 @@ export default function Splash({ closing, onOpen }: SplashProps) {
         <h1 className="splash__names">
           Yedukondalu <span className="splash__amp">&amp;</span> Pavani
         </h1>
-        <p className="splash__telugu">రేవు వారి పెళ్ళి</p>
+        <p className="splash__telugu">రేవు వారి వివాహ ఆహ్వానము</p>
 
         <div className="splash__ring" aria-hidden="true">
           <button

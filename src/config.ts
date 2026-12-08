@@ -84,17 +84,7 @@ export const CONTACTS = [
   },
 ]
 
-/* ------------------------------------------------------------
-   WEDDING SONG — drop your Telugu marriage song file into
-   public/images/ as "wedding-song.mp3" (or update src below
-   to another audio URL). It plays when the invitation opens.
-   ------------------------------------------------------------ */
-export const MUSIC_CONFIG = {
-  title: 'Telugu Marriage Song',
-  src: '/images/wedding-song.mp3',
-}
-
 export const BLESSING =
   'With the blessings of Sri Veera Venkata Satyanarayana Swamy, Annavaram'
-export const SACRED_TEXT = '|| Sri Rama Jayam ||'
+export const SACRED_TEXT = 'శ్రీరస్తు - శుభమస్తు - అవిఘ్నమస్తు'
 export const COMPLIMENTS_FROM = 'Revu Family, Relatives & Friends'
