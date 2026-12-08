@@ -11,6 +11,7 @@ import {
 import Reveal from './components/Reveal'
 import Countdown from './components/Countdown'
 import OrnamentDivider from './components/OrnamentDivider'
+import MusicToggle from './components/MusicToggle'
 import {
   MUHURTHAM_LABEL,
   MUHURTHAM_TIME_PLACEHOLDER,
@@ -82,6 +83,8 @@ export default function Invitation() {
           </div>
         </div>
       </section>
+
+      <MusicToggle />
 
       <OrnamentDivider />
 

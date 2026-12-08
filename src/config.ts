@@ -1,3 +1,4 @@
+import weddingSong from './assests/song.mp3'
 import img1 from './assests/img1.jpeg'
 import img2 from './assests/img2.jpeg'
 import img3 from './assests/img3.jpeg'
@@ -83,6 +84,11 @@ export const CONTACTS = [
     whatsapp: 'https://wa.me/919381827345',
   },
 ]
+
+export const MUSIC_CONFIG = {
+  title: 'Wedding Song',
+  src: weddingSong,
+}
 
 export const BLESSING =
   'With the blessings of Sri Veera Venkata Satyanarayana Swamy, Annavaram'
