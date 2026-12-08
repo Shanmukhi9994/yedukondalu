@@ -3,7 +3,7 @@ import img2 from './assests/img2.jpeg'
 import img3 from './assests/img3.jpeg'
 import img4 from './assests/img4.jpeg'
 import img5 from './assests/img5.jpeg'
-import img6 from './assests/img6.jpeg'
+import img6 from './assests/img6.png'
 
 /* ============================================================
    WEDDING CONFIG — edit everything here, no other files needed

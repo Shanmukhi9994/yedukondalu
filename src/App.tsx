@@ -6,12 +6,23 @@ import Invitation from './Invitation'
 
 export default function App() {
   const [closing, setClosing] = useState(false)
-  const [opened, setOpened] = useState(false)
+  const [opened, setOpened] = useState(() => window.location.hash === '#invitation')
 
   const handleOpen = () => {
     setClosing(true)
+    window.location.hash = 'invitation'
     window.setTimeout(() => setOpened(true), 1100)
   }
+
+  useEffect(() => {
+    const syncInvitation = () => {
+      setOpened(window.location.hash === '#invitation')
+      setClosing(false)
+    }
+
+    window.addEventListener('hashchange', syncInvitation)
+    return () => window.removeEventListener('hashchange', syncInvitation)
+  }, [])
 
   useEffect(() => {
     document.body.style.overflow = opened ? '' : 'hidden'
