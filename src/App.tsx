@@ -9,9 +9,8 @@ export default function App() {
   const [opened, setOpened] = useState(() => window.location.hash === '#invitation')
 
   const handleOpen = () => {
-    setClosing(true)
     window.location.hash = 'invitation'
-    window.setTimeout(() => setOpened(true), 1100)
+    setOpened(true)
   }
 
   useEffect(() => {
