@@ -14,19 +14,20 @@ export const MUHURTHAM_CONFIG = {
   year: 2026,
   month: 12,
   day: 13,
-  hour: 0, // 24h format — update with exact muhurtham hour
-  minute: 0,
+  hour: 20,
+  minute: 22,
 }
 
 export const MUHURTHAM_LABEL = 'Sunday, 13th December 2026'
-export const MUHURTHAM_TIME_PLACEHOLDER = '[Insert Muhurtham Time]'
+export const MUHURTHAM_TIME_PLACEHOLDER = '8:22 PM'
 export const NAKSHATRAM = 'Sravana Nakshatram'
 
 // Reception & Dinner details (fully configurable)
 export const RECEPTION_CONFIG = {
-  event: 'Reception & Dinner',
+  event: 'Vratam, Reception & Dinner',
   dateLabel: 'Monday, 14th December 2026',
-  lunchTime: 'Lunch from 11:00 AM onwards',
+  vratamTime: 'Vratam at 8:00 AM at home',
+  lunchTime: 'Reception & Lunch from 11:00 AM onwards',
   dinnerTime: 'Dinner from 7:00 PM onwards',
   venue: 'Our Residence, Chorampudi Suburb, Vadlagaruvu',
   address: 'Bantumilli Mandal, Krishna Dist.',

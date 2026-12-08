@@ -216,6 +216,10 @@ export default function Invitation() {
                 </li>
                 <li>
                   <Clock size={18} />
+                  <span>{RECEPTION_CONFIG.vratamTime}</span>
+                </li>
+                <li>
+                  <Clock size={18} />
                   <span>{RECEPTION_CONFIG.lunchTime}</span>
                 </li>
                 <li>
