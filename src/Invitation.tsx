@@ -284,6 +284,7 @@ export default function Invitation() {
         <Reveal delay={200}>
           <p className="footer__telugu">శుభం ఆయురారోగ్య సంపద అభివృద్ధిరస్తు</p>
           <p className="footer__fine shimmer-text">{SACRED_TEXT}</p>
+          <p className="footer__fine">Edited by risewithshannu, 9347639994</p>
         </Reveal>
       </footer>
     </main>
