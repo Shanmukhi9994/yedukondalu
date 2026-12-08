@@ -46,7 +46,12 @@ export default function Splash({ closing, onOpen }: SplashProps) {
         <p className="splash__telugu">రేవు వారి పెళ్ళి</p>
 
         <div className="splash__ring" aria-hidden="true">
-          <button type="button" className="btn-shimmer splash__open" onClick={onOpen}>
+          <button
+            type="button"
+            className="btn-shimmer splash__open"
+            onPointerUp={onOpen}
+            onClick={onOpen}
+          >
             <span className="btn-shimmer__text">Open Invitation</span>
           </button>
         </div>

@@ -5,23 +5,15 @@ import ScrollProgress from './components/ScrollProgress'
 import Invitation from './Invitation'
 
 export default function App() {
-  const [closing, setClosing] = useState(false)
   const [opened, setOpened] = useState(() => window.location.hash === '#invitation')
 
   const handleOpen = () => {
-    window.location.hash = 'invitation'
+    if (opened) return
+
+    window.history.replaceState(null, '', '#invitation')
     setOpened(true)
   }
 
-  useEffect(() => {
-    const syncInvitation = () => {
-      setOpened(window.location.hash === '#invitation')
-      setClosing(false)
-    }
-
-    window.addEventListener('hashchange', syncInvitation)
-    return () => window.removeEventListener('hashchange', syncInvitation)
-  }, [])
 
   useEffect(() => {
     document.body.style.overflow = opened ? '' : 'hidden'
@@ -39,7 +31,7 @@ export default function App() {
           <Invitation />
         </>
       ) : (
-        <Splash closing={closing} onOpen={handleOpen} />
+        <Splash closing={false} onOpen={handleOpen} />
       )}
     </div>
   )
